@@ -42,7 +42,10 @@
   * User storyd registreerimise ja sisselogimise kohta
 
 * Jorgen Ööpik
-  * asd
+  * Tarkvaraga tutvumine
+  * Github-i keskkonna tegemine projekti ja tiimi jaoks
+  * Mõtisklenud projekti disaini ning otsinud potentsiaalseid ideid
+
 
 * Jelena Šibalova
   * asd
