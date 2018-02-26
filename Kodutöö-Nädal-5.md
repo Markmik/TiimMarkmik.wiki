@@ -18,10 +18,10 @@
 * Rakenduse kasutaja saab rakenduse esmasel avamisel valida sisselogimise ja uue kasutajakonto registreerimise vahel. Sisselogides saan ma juurdepääsu ülejäänud rakenduse funktsioonidele, kasutajakonto registreerimisel saan ma Kasutaja millega sisse logida.
 
 * Sisselogimata kasutajana saan ma logida sisse sisestades oma konto kasutajanime ja parooli. 
-* * Tulemus: Saan juurdepääsu rakenduse funktsioonidele.
+  * Tulemus: Saan juurdepääsu rakenduse funktsioonidele.
 
 * Potentsiaalse kasutajana(ei ole registreerinud) saan ma registreerida kasutajakonto sisestades oma e-mail ja soovitud kasutajanime ja parooli. Olles seda teinud ja "Registreeri" nupule vajutanud, salvestab süsteem selle kasutaja kui kõik vajalikud itngimused on täidetud(Hilisemas iteratsioonis) ja ma saan sisse logida rakendusse.
-* * Tulemus: Kasutaja millega rakendust kasutada.
+  * Tulemus: Kasutaja millega rakendust kasutada.
 
 * Sisseloginud kasutajana saan ma näha enda kirjutatud märkmeid.
 
@@ -37,12 +37,12 @@
 ## Raport iga liikme tehtud tööde kohta alates aine algusest
 
 * Jaanis Heido
- * * Tutvusin projekti tegemiseks vajaliku tarkvaraga(Java, html, aurelia, spring boot)
- * * Arutasin tiimis projekti ülesehitust
- * * User storyd registreerimise ja sisselogimise kohta
+  * Tutvusin projekti tegemiseks vajaliku tarkvaraga(Java, html, aurelia, spring boot)
+  * Arutasin tiimis projekti ülesehitust
+  * User storyd registreerimise ja sisselogimise kohta
 
 * Jorgen Ööpik
-* * 
+  * asd
 
 * Jelena Šibalova
-* * 
+  * asd
