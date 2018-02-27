@@ -48,4 +48,6 @@
 
 
 * Jelena Šibalova
-  * asd
+  * Nõudete ja taski hindamine kuni tiimi kokkuleppe saavutamiseni
+  * Kasutajaliidese prototüüpi loomine
+  * Uurisin Scrum ja Kanban iteratsioonide kohta
