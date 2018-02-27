@@ -24,12 +24,16 @@
   * Tulemus: Kasutaja millega rakendust kasutada.
 
 * Sisseloginud kasutajana saan ma näha enda kirjutatud märkmeid.
+  * Tulemus: Nimekiri tehtud märkmete pealkirjadest, millele vajutades saab vaadata märkme sisu.
 
-* Märkmete tegemise kohta
+* Sisseloginud kasutajana saan märkmete vaate alt teha uue märkme vajutades uus märge nupule. Siis avab uue märkme tegemise vaate, kus ma saan sisestada märkme pleakirja ja sisu ja selle salvestada.
+  * Tulemus: Uus märge.
 
-* Meeldetuletuste seadmise kohta
+* Sisseloginud kasutajana saan meeldetuletuste vaate alt teha uue meeldetuletuse vajutades uus meeldetuletus nupule. Siis avab uue meedletuletuse tegemise vaate, kus ma saan sisestada meeldetuletuse teksti, ja meeldetuletamise tähtaja ja selle salvestada.
+  * Tulemus: Uus meeldetuletus.
 
-* Seatud Meeldetuletuste vaatamise kohta
+* Sisseloginud kasutajana saan ma näha enda tehtud meeldetuletusi.
+  * Tulemus: Nimekiri tehtud meeldetuletuse kuupäaevade/kellaaegadega, millele vajutades saab vaadata meeldetuletuse teksti.
 
 
 ## Taskid on Issues tabi all githubis. Saab vaadata ka Projects tabi alt.
@@ -39,7 +43,7 @@
 * Jaanis Heido
   * Tutvusin projekti tegemiseks vajaliku tarkvaraga(Java, html, aurelia, spring boot)
   * Arutasin tiimis projekti ülesehitust
-  * User storyd registreerimise ja sisselogimise kohta
+  * User storyd registreerimise ja sisselogimise kohta, taskid
 
 * Jorgen Ööpik
   * Tarkvaraga tutvumine
