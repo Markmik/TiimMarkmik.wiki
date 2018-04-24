@@ -9,6 +9,7 @@
 ## Millega peaks alustama
 * Unit testid
 * Tõsisemalt suhtuma asjasse
+* Retrospektiiv tegelt väga sarnane eelmise retrospektiiviga, seega võiks sellest õppida 
 
 ## Mida peaks lõpetama
 * Prokrastineerimise
