@@ -1,0 +1,1 @@
+Meie Märkmik on unikaalse ja erilise disainiga märkmete ja meeldetuletuste haldamise keskkond. Sobilik kõigile kes soovivad arvuti vahendusel Kirjutada ja salvestada teksti. Ja märkida meeldetuletusi mida õigel ajal siis näha.
